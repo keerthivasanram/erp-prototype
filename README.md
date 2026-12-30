@@ -1,5 +1,7 @@
 # Spark ERP · Campus portal prototype
 
+**[Project report · Spark ERP · College administration](PROJECT_REPORT.md)**
+
 Spark ERP lets students, staff and administrators explore the same college processes from different roles. It covers admissions, attendance, exams, results, fees and campus services in a React interface.
 
 ## Run locally
